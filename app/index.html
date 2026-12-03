@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#24425E">
+  <title>Parentpeak laden</title>
+  <link rel="icon" href="../assets/app-icon.png?v=4">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #F5F7F6; color: #24425E; text-align: center; }
+    main { padding: 32px 20px; max-width: 420px; }
+    img.logo { width: 96px; height: 96px; border-radius: 22px; }
+    h1 { font-size: 1.5rem; margin: 18px 0 8px; }
+    p { margin: 0 0 22px; line-height: 1.5; }
+    .badges { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .badges img { height: 50px; width: auto; max-width: 100%; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="../assets/app-icon.png?v=4" alt="Parentpeak">
+    <h1 id="title">Parentpeak laden</h1>
+    <p id="text">Die App für Eltern, für iPhone und Android.</p>
+    <div class="badges">
+      <a id="ios" href="https://apps.apple.com/app/parentpeak/id6831707635"><img src="../assets/store/badge-appstore.svg" alt="Download on the App Store"></a>
+      <a id="android" href="https://play.google.com/store/apps/details?id=com.parentpeak.app"><img src="../assets/store/badge-googleplay.png" alt="Get it on Google Play"></a>
+    </div>
+  </main>
+  <script>
+    // QR-Ziel für Flyer und Aushänge: parentpeak.com/app?src=<quelle>.
+    // Zählt den Scan anonym (nur Quelle und Plattform, keine Cookies) und
+    // leitet Handys direkt in den passenden Store weiter.
+    (function () {
+      var APP_STORE = 'https://apps.apple.com/app/parentpeak/id6831707635';
+      var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.parentpeak.app';
+      // Anbieter-ID aus App Store Connect (App-Analyse > Kampagnen). Leer = Apple zählt die Kampagne nicht.
+      var APPLE_PROVIDER_TOKEN = '';
+      var params = new URLSearchParams(location.search);
+      var raw = (params.get('src') || '').toLowerCase();
+      var src = /^[a-z0-9][a-z0-9-]{0,39}$/.test(raw) ? raw : '';
+      var ua = navigator.userAgent || '';
+      var platform = /android/i.test(ua) ? 'android'
+        : (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) ? 'ios'
+        : 'other';
+      var ios = APP_STORE;
+      var android = PLAY_STORE;
+      if (src) {
+        ios += APPLE_PROVIDER_TOKEN ? '?pt=' + APPLE_PROVIDER_TOKEN + '&ct=' + src + '&mt=8' : '';
+        android += '&referrer=' + encodeURIComponent('utm_source=' + src + '&utm_medium=qr');
+        try {
+          navigator.sendBeacon('https://api.parentpeak.com/go/scan?src=' + src + '&p=' + platform);
+        } catch (e) { /* Zählung ist optional */ }
+      }
+      document.getElementById('ios').href = ios;
+      document.getElementById('android').href = android;
+      var lang = (navigator.language || 'de').slice(0, 2);
+      var texts = {
+        en: ['Get Parentpeak', 'The app for parents, for iPhone and Android.'],
+        tr: ['Parentpeak\'i indir', 'Ebeveynler için uygulama, iPhone ve Android için.'],
+        ku: ['Parentpeak daxîne', 'Sepana ji bo dêûbavan, ji bo iPhone û Android.'],
+        fr: ['Télécharger Parentpeak', 'L’app pour les parents, sur iPhone et Android.'],
+        es: ['Descargar Parentpeak', 'La app para madres y padres, para iPhone y Android.'],
+        it: ['Scarica Parentpeak', 'L’app per genitori, per iPhone e Android.'],
+        ar: ['حمّل Parentpeak', 'تطبيق للآباء والأمهات، لأجهزة iPhone وAndroid.']
+      };
+      if (texts[lang]) {
+        document.documentElement.lang = lang;
+        if (lang === 'ar') document.documentElement.dir = 'rtl';
+        document.getElementById('title').textContent = texts[lang][0];
+        document.getElementById('text').textContent = texts[lang][1];
+        document.title = texts[lang][0];
+      }
+      if (platform !== 'other') {
+        setTimeout(function () { location.replace(platform === 'ios' ? ios : android); }, 150);
+      }
+    })();
+  </script>
+</body>
+</html>
