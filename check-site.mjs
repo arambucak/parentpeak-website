@@ -14,6 +14,7 @@ const requiredFiles = [
   'assets/store/badge-googleplay.png',
   'assets/store/qr_appstore.png',
   'assets/store/qr_googleplay.png',
+  'app/index.html',
 ];
 
 await Promise.all(requiredFiles.map((file) => access(new URL(file, import.meta.url))));
@@ -44,5 +45,13 @@ if (/UG \(haftungsbeschränkt\)|komplett kostenlos|DSGVO-konform|Open Source Tra
 const script = await readFile(new URL('script.js', import.meta.url), 'utf8');
 if (/Beta-Tester|TestFlight|beta tester|Join the beta/i.test(html + script)) {
   throw new Error('Found outdated beta wording; the app is live in the stores.');
+}
+// Ehrlichkeit: solange Premium nicht startet, nichts "für immer" versprechen.
+if (/für immer kostenlos|Basis dauerhaft|free forever|Free, always|pour toujours|para siempre|per sempre|kalıcı olarak ücretsiz|her dem belaş|مجانية دائمًا/i.test(html + script)) {
+  throw new Error('Found a "free forever" promise; Premium is planned, keep pricing honest.');
+}
+const qrPage = await readFile(new URL('app/index.html', import.meta.url), 'utf8');
+for (const snippet of ['https://api.parentpeak.com/go/scan', 'https://apps.apple.com/app/parentpeak/id6831707635', 'https://play.google.com/store/apps/details?id=com.parentpeak.app', 'noindex']) {
+  if (!qrPage.includes(snippet)) throw new Error(`QR page misses: ${snippet}`);
 }
 console.log('Parentpeak website checks passed.');
