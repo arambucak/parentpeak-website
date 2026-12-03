@@ -29,7 +29,7 @@ const requiredSnippets = [
   'id="features"',
   'id="philosophie"',
   'id="sicherheit"',
-  'href="https://parentpeak.de"',
+  'href="https://app.parentpeak.com"',
 ];
 
 for (const snippet of requiredSnippets) {
