@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4CAF50">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Parentpeak für Familienzentren: Krabbelgruppen, Elterncafés und Kurse kostenlos selbst eintragen, ganz ohne Datumseingabe. Mit A4-Aushang zum Ausdrucken.">
+  <link rel="canonical" href="https://parentpeak.com/familienzentren/">
+  <meta property="og:title" content="Parentpeak für Familienzentren">
+  <meta property="og:description" content="Eure Angebote dort, wo Eltern suchen. Kostenlos selbst eintragen, ganz ohne Datumseingabe.">
+  <meta property="og:image" content="https://parentpeak.com/assets/og-image.png">
+  <link rel="icon" href="../assets/app-icon.png?v=4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Parentpeak für Familienzentren</title>
+  <style>
+    :root { --green:#4CAF50; --green-dark:#2E7D32; --navy:#24425E; --ink:#1a2b22; --muted:#55645c; --bg:#f6faf7; --line:#e2ece5; --cream:#FFF8EE; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'Inter',system-ui,sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+    a { color:var(--green-dark); }
+    .nav { background:#fff; border-bottom:1px solid var(--line); }
+    .nav-inner { max-width:1040px; margin:0 auto; padding:14px 24px; display:flex; align-items:center; gap:10px; }
+    .nav-inner img { width:34px; height:34px; border-radius:8px; }
+    .nav-inner .brand { color:var(--ink); text-decoration:none; font-weight:800; font-size:1.05rem; }
+    .nav-inner .back { margin-left:auto; font-weight:600; font-size:0.9rem; text-decoration:none; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+    .hero { background:linear-gradient(170deg, var(--cream) 0%, #fff 60%, #EAF7EC 100%); border-bottom:1px solid var(--line); }
+    .hero .wrap { padding-top:64px; padding-bottom:56px; }
+    .eyebrow { color:var(--green); font-weight:800; letter-spacing:.08em; text-transform:uppercase; font-size:.85rem; margin:0 0 10px; }
+    h1 { font-size:clamp(2rem, 5vw, 3.2rem); line-height:1.1; font-weight:900; color:var(--navy); margin:0 0 18px; }
+    .lead { font-size:1.2rem; color:var(--muted); max-width:720px; margin:0 0 28px; }
+    .buttons { display:flex; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:14px 22px; border-radius:14px; font-weight:700; text-decoration:none; }
+    .btn-primary { background:var(--green); color:#fff; }
+    .btn-ghost { background:#fff; color:var(--navy); border:2px solid var(--line); }
+    section { padding:56px 0; }
+    h2 { font-size:clamp(1.5rem, 3.4vw, 2.1rem); line-height:1.2; color:var(--navy); margin:0 0 12px; font-weight:900; }
+    .sub { color:var(--muted); max-width:720px; margin:0 0 28px; font-size:1.05rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px 24px; }
+    .card h3 { margin:0 0 6px; font-size:1.1rem; color:var(--navy); }
+    .card p { margin:0; color:var(--muted); }
+    .icon { font-size:1.8rem; display:block; margin-bottom:6px; }
+    .steps { counter-reset:step; list-style:none; padding:0; margin:0; display:grid; gap:14px; }
+    .steps li { counter-increment:step; background:#fff; border:1px solid var(--line); border-radius:18px; padding:18px 22px 18px 76px; position:relative; color:var(--muted); }
+    .steps li::before { content:counter(step); position:absolute; left:20px; top:16px; width:40px; height:40px; border-radius:50%; background:var(--green); color:#fff; font-weight:900; display:flex; align-items:center; justify-content:center; }
+    .steps strong { color:var(--ink); }
+    .ui { font-weight:700; color:var(--navy); background:#EEF4F8; border-radius:6px; padding:1px 6px; white-space:nowrap; }
+    .two { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
+    .materials { display:grid; grid-template-columns:260px 1fr; gap:28px; align-items:center; }
+    .materials img { width:100%; border-radius:12px; border:1px solid var(--line); box-shadow:0 12px 30px rgba(36,66,94,.12); }
+    .note { font-size:.92rem; color:var(--muted); }
+    .contact { background:var(--navy); color:#fff; border-radius:24px; padding:34px 32px; }
+    .contact h2 { color:#fff; }
+    .contact p { color:rgba(255,255,255,.88); }
+    .contact a { color:#FFD18A; font-weight:700; }
+    footer { text-align:center; padding:32px 24px; color:var(--muted); font-size:.85rem; }
+    footer a { margin:0 8px; }
+    @media (max-width: 760px) { .two, .materials { grid-template-columns:1fr; } .materials img { max-width:260px; } }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <img src="../assets/app-icon.png?v=4" alt="Parentpeak Logo">
+      <a class="brand" href="../">Parentpeak</a>
+      <a class="back" href="../">← Zur Startseite</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Für Familienzentren</p>
+      <h1>Ihre Angebote dort, wo Eltern nach Hilfe und Ideen suchen.</h1>
+      <p class="lead">Parentpeak ist eine Familien-App für Eltern. Familienzentren können ihre Krabbelgruppen, Elterncafés,
+        Beratungen und Kurse selbst eintragen. Regelmäßige Angebote brauchen kein Datum: Wochentag, Uhrzeit, fertig.
+        Das Eintragen ist kostenlos.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#eintragen">So tragen Sie Angebote ein</a>
+        <a class="btn btn-ghost" href="ParentPeak-Aushang-A4.pdf" download>A4-Aushang herunterladen</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h2>Warum Parentpeak?</h2>
+        <p class="sub">Viele Eltern erfahren zu spät, was es in ihrer Nähe gibt. Parentpeak zeigt Angebote dort, wo Eltern ohnehin
+          nach Rat, Rezepten und Ausflügen schauen, und das in acht Sprachen.</p>
+        <div class="two">
+          <div class="card">
+            <span class="icon" aria-hidden="true">🌱</span>
+            <h3>Pädagogisch fundiert</h3>
+            <p>Die KI-Elternberatung und die täglichen Impulse orientieren sich an der Gewaltfreien Kommunikation nach Marshall
+              Rosenberg, an Jesper Juul und an Erkenntnissen aus Montessori-Pädagogik und Hirnforschung. Bedürfnisorientiert,
+              ohne Bewertung und ohne Strafen. Die KI ersetzt keine Fachberatung, Ihre Angebote vor Ort bleiben wichtig.</p>
+          </div>
+          <div class="card">
+            <span class="icon" aria-hidden="true">🤝</span>
+            <h3>Solidarisch</h3>
+            <p>Der Verschenkmarkt hilft, Kindersachen in der Nachbarschaft weiterzugeben. Der Familien-Geld-Wegweiser erklärt
+              Leistungen wie Kindergeld, Kinderzuschlag, Wohngeld und das Bildungs- und Teilhabepaket. In der Familien-Community
+              lernen sich Familien aus der Umgebung kennen.</p>
+          </div>
+          <div class="card">
+            <span class="icon" aria-hidden="true">🌍</span>
+            <h3>Mehrsprachig</h3>
+            <p>Die App gibt es auf Deutsch, Englisch, Türkisch, Kurdisch, Arabisch, Französisch, Spanisch und Italienisch.
+              So erreichen Ihre Angebote auch Familien, die gerade erst angekommen sind.</p>
+          </div>
+          <div class="card">
+            <span class="icon" aria-hidden="true">🔒</span>
+            <h3>Sie behalten die Kontrolle</h3>
+            <p>Sie entscheiden selbst, was Sie veröffentlichen. Jedes Angebot können Sie jederzeit ändern, für einzelne Tage
+              absagen, für die Ferien pausieren oder beenden.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="eintragen" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+      <div class="wrap">
+        <h2>So tragen Sie Ihre Angebote ein</h2>
+        <p class="sub">Einmal eingerichtet, laufen Ihre regelmäßigen Angebote von allein weiter. Die App zeigt immer die Termine der
+          nächsten Wochen und verlängert sie automatisch.</p>
+        <ol class="steps">
+          <li><strong>App laden und Konto anlegen.</strong> Parentpeak gibt es kostenlos im
+            <a href="https://apps.apple.com/app/parentpeak/id6831707635" target="_blank" rel="noopener">App Store</a> und bei
+            <a href="https://play.google.com/store/apps/details?id=com.parentpeak.app" target="_blank" rel="noopener">Google Play</a>.
+            Am besten mit der Dienst-E-Mail-Adresse Ihres Zentrums.</li>
+          <li><strong>Events öffnen.</strong> Auf der Startseite <span class="ui">Events &amp; Aktivitäten</span> antippen,
+            dann <span class="ui">Event planen</span>.</li>
+          <li><strong>„Regelmäßiges Angebot“ wählen.</strong> Oben zwischen <span class="ui">Einmaliger Termin</span> und
+            <span class="ui">Regelmäßiges Angebot</span> umschalten. Ein Datum brauchen Sie dafür nicht.</li>
+          <li><strong>Angebote eintragen oder Wochenplan fotografieren.</strong> Unter <span class="ui">Angebote eintragen</span>
+            geben Sie Einrichtung und Adresse einmal ein und fügen dann jedes Angebot mit Wochentag, Uhrzeit und Rhythmus hinzu
+            (wöchentlich, alle 14 Tage oder z. B. „1. Mittwoch im Monat“). Haben Sie schon einen gedruckten Wochenplan, tippen Sie
+            auf <span class="ui">Wochenplan fotografieren</span>. Die App liest die Angebote aus und Sie prüfen sie nur noch.</li>
+          <li><strong>Ausfälle und Ferien eintragen.</strong> Unter <span class="ui">Meine regelmäßigen Angebote</span> tippen Sie
+            auf einen Termin, wenn er ausfällt. Ferien tragen Sie als Pause für ein oder alle Angebote ein. Eltern, die Ihrem
+            Angebot folgen, bekommen eine Nachricht.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Aushang für Ihr Zentrum</h2>
+        <div class="materials">
+          <a href="ParentPeak-Aushang-A4.pdf" download><img src="aushang-vorschau.webp" width="620" height="877" alt="Vorschau des A4-Aushangs von Parentpeak" loading="lazy"></a>
+          <div>
+            <p class="sub">Der A4-Aushang erklärt Eltern die App in einfachen Worten. Mit dem QR-Code laden sie Parentpeak direkt
+              herunter. Er hat einen weißen Rand und lässt sich auf jedem Bürodrucker drucken, gern auch in Schwarz-Weiß.</p>
+            <div class="buttons">
+              <a class="btn btn-primary" href="ParentPeak-Aushang-A4.pdf" download>A4-Aushang (PDF)</a>
+              <a class="btn btn-ghost" href="ParentPeak-QR-Code.png" download>QR-Code für eigene Materialien (PNG)</a>
+            </div>
+            <p class="note">Sie möchten den QR-Code auf Ihren eigenen Wochenplan oder Newsletter setzen? Gern, dafür ist die PNG-Datei gedacht.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0;">
+      <div class="wrap">
+        <div class="contact">
+          <h2>Fragen? Wir helfen gern.</h2>
+          <p>Schreiben Sie uns an <a href="mailto:partner@parentpeak.de">partner@parentpeak.de</a>. Wir antworten persönlich und
+            zeigen Ihnen bei Bedarf in einem kurzen Telefonat, wie das Eintragen funktioniert.</p>
+          <p class="note" style="color:rgba(255,255,255,.75);margin-bottom:0;">Parentpeak wird in Berlin entwickelt. Die App ist im
+            Moment für alle kostenlos. Später kommt ein optionales Premium-Abo dazu. Bevor sich etwas ändert, sagen wir es Ihnen
+            rechtzeitig.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="../datenschutz.html">Datenschutz</a>
+    <a href="../agb.html">AGB</a>
+    <a href="../impressum.html">Impressum</a>
+  </footer>
+</body>
+</html>
