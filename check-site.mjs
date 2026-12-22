@@ -57,6 +57,9 @@ const pressPage = await readFile(new URL('presse/index.html', import.meta.url), 
 if (/komplett kostenlos|DSGVO-konform|für immer kostenlos|free forever|kalıcı olarak ücretsiz|Beta-Tester|TestFlight/i.test(pressPage)) {
   throw new Error('Press page contains an unsupported or outdated claim.');
 }
+if (/0163|\+49163|tel:/i.test(pressPage)) {
+  throw new Error('Press page must not show a private phone number.');
+}
 for (const snippet of ['parentpeak.com/app?src=koepru', 'partner@parentpeak.de', 'keine Rechtsberatung']) {
   if (!pressPage.includes(snippet)) throw new Error(`Press page misses: ${snippet}`);
 }
