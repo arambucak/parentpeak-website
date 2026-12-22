@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4CAF50">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Presse und Medien: Texte, Bilder, Videos und QR-Codes zu ParentPeak, der Familien-App für Eltern. Auf Deutsch und Türkisch.">
+  <link rel="canonical" href="https://parentpeak.com/presse/">
+  <meta property="og:title" content="ParentPeak Presse / Basın">
+  <meta property="og:description" content="Pressematerial zu ParentPeak: Texte, Bilder, Videos und QR-Codes auf Deutsch und Türkisch.">
+  <meta property="og:image" content="https://parentpeak.com/assets/og-image.png">
+  <link rel="icon" href="../assets/app-icon.png?v=4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <title>ParentPeak Presse / Basın</title>
+  <style>
+    :root { --green:#4CAF50; --green-dark:#2E7D32; --navy:#24425E; --ink:#1a2b22; --muted:#55645c; --bg:#f6faf7; --line:#e2ece5; --cream:#FFF8EE; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'Inter',system-ui,sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+    a { color:var(--green-dark); }
+    body[data-lang="de"] [data-l="tr"], body[data-lang="tr"] [data-l="de"] { display:none !important; }
+    .nav { background:#fff; border-bottom:1px solid var(--line); }
+    .nav-inner { max-width:1040px; margin:0 auto; padding:14px 24px; display:flex; align-items:center; gap:10px; }
+    .nav-inner img { width:34px; height:34px; border-radius:8px; }
+    .nav-inner .brand { color:var(--ink); text-decoration:none; font-weight:800; font-size:1.05rem; }
+    .langs { margin-left:auto; display:flex; gap:6px; }
+    .langs button { border:2px solid var(--line); background:#fff; color:var(--navy); font:inherit; font-weight:800; border-radius:10px; padding:6px 14px; cursor:pointer; }
+    body[data-lang="de"] .langs [data-set="de"], body[data-lang="tr"] .langs [data-set="tr"] { background:var(--navy); color:#fff; border-color:var(--navy); }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+    .hero { background:linear-gradient(170deg, var(--cream) 0%, #fff 60%, #EAF7EC 100%); border-bottom:1px solid var(--line); }
+    .hero .wrap { padding-top:56px; padding-bottom:48px; }
+    .eyebrow { color:var(--green); font-weight:800; letter-spacing:.08em; text-transform:uppercase; font-size:.85rem; margin:0 0 10px; }
+    h1 { font-size:clamp(2rem, 5vw, 3rem); line-height:1.1; font-weight:900; color:var(--navy); margin:0 0 16px; }
+    .lead { font-size:1.15rem; color:var(--muted); max-width:760px; margin:0 0 24px; }
+    .buttons { display:flex; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:12px 20px; border-radius:14px; font-weight:700; text-decoration:none; }
+    .btn-primary { background:var(--green); color:#fff; }
+    .btn-ghost { background:#fff; color:var(--navy); border:2px solid var(--line); }
+    section { padding:48px 0; }
+    section.alt { background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    h2 { font-size:clamp(1.4rem, 3.2vw, 2rem); line-height:1.2; color:var(--navy); margin:0 0 10px; font-weight:900; }
+    .sub { color:var(--muted); max-width:760px; margin:0 0 22px; }
+    table { border-collapse:collapse; width:100%; background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+    td { padding:10px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+    td:first-child { width:30%; font-weight:700; color:var(--navy); }
+    .list { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
+    .list li { background:#fff; border:1px solid var(--line); border-radius:14px; padding:12px 18px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:18px; }
+    .shot { margin:0; background:#fff; border:1px solid var(--line); border-radius:16px; padding:10px; text-align:center; font-size:.92rem; }
+    .shot img, .shot video { width:100%; height:auto; border-radius:10px; display:block; background:#eee; }
+    .shot figcaption { padding-top:8px; color:var(--muted); }
+    .qrs { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:18px; }
+    .qrs .shot img { width:180px; margin:0 auto; }
+    code { background:#EEF4F8; padding:1px 6px; border-radius:6px; font-size:.85rem; word-break:break-all; }
+    .copy { background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; color:var(--muted); }
+    .contact { background:var(--navy); color:#fff; border-radius:24px; padding:32px; }
+    .contact h2 { color:#fff; } .contact p { color:rgba(255,255,255,.9); } .contact a { color:#FFD18A; font-weight:700; }
+    .note { font-size:.9rem; color:var(--muted); }
+    footer { text-align:center; padding:28px 24px; color:var(--muted); font-size:.85rem; }
+    footer a { margin:0 8px; }
+    ol.use { padding-left:20px; color:var(--muted); } ol.use li { margin-bottom:6px; }
+  </style>
+</head>
+<body data-lang="de">
+  <nav class="nav">
+    <div class="nav-inner">
+      <img src="../assets/app-icon.png?v=4" alt="ParentPeak Logo">
+      <a class="brand" href="../">ParentPeak</a>
+      <div class="langs"><button type="button" data-set="de">Deutsch</button><button type="button" data-set="tr">Türkçe</button></div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <div data-l="de">
+        <p class="eyebrow">Presse &amp; Medien</p>
+        <h1>ParentPeak für Redaktionen</h1>
+        <p class="lead">ParentPeak ist eine Familien-App für Eltern mit pädagogischer Beratung, Orientierung im Alltag und einer Familien-Community. Hier finden Redaktionen Texte, Bilder, Videos und QR-Codes zur freien Verwendung in der Berichterstattung über ParentPeak, auf Deutsch und Türkisch.</p>
+        <div class="buttons"><a class="btn btn-primary" href="#texte">Texte</a><a class="btn btn-ghost" href="#bilder">Bilder</a><a class="btn btn-ghost" href="#videos">Videos</a><a class="btn btn-ghost" href="#qr">QR-Codes &amp; Links</a></div>
+      </div>
+      <div data-l="tr">
+        <p class="eyebrow">Basın ve medya</p>
+        <h1>Editörler için ParentPeak</h1>
+        <p class="lead">ParentPeak, pedagojik danışmanlık, günlük hayatta yön gösterme ve bir Aile Topluluğu sunan, ebeveynler için bir aile uygulamasıdır. Burada editörler, ParentPeak ile ilgili haberlerde serbestçe kullanılabilecek metinleri, görselleri, videoları ve QR kodları Almanca ve Türkçe bulabilir.</p>
+        <div class="buttons"><a class="btn btn-primary" href="#texte">Metinler</a><a class="btn btn-ghost" href="#bilder">Görseller</a><a class="btn btn-ghost" href="#videos">Videolar</a><a class="btn btn-ghost" href="#qr">QR kodlar ve bağlantılar</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="profil">
+      <div class="wrap">
+        <h2 data-l="de">Kurzprofil</h2><h2 data-l="tr">Kısa profil</h2>
+        <table data-l="de">
+          <tr><td>Was ist es?</td><td>Familien-App für Eltern</td></tr>
+          <tr><td>Plattformen</td><td>iPhone (App Store), Android (Google Play)</td></tr>
+          <tr><td>Sprachen</td><td>Deutsch, Englisch, Türkisch, Kurdisch (Kurmancî) und weitere</td></tr>
+          <tr><td>Schwerpunkte</td><td>Pädagogische Beratung, Entwicklung, Gemeinschaft, Orientierung im Alltag</td></tr>
+          <tr><td>Kosten</td><td>Für Eltern kostenlos. Später kann es ein freiwilliges Premium-Abo für Zusatzfunktionen geben. Das Eintragen für Einrichtungen bleibt kostenlos.</td></tr>
+          <tr><td>Gründer</td><td>Fatih Bucak, früher fast fünf Jahre Erzieher</td></tr>
+          <tr><td>Wichtige Grenzen</td><td>Keine Diagnosen, keine Rechtsberatung, kein Ersatz für Fachleute</td></tr>
+        </table>
+        <table data-l="tr">
+          <tr><td>Nedir?</td><td>Ebeveynler için aile uygulaması</td></tr>
+          <tr><td>Platformlar</td><td>iPhone (App Store), Android (Google Play)</td></tr>
+          <tr><td>Diller</td><td>Almanca, İngilizce, Türkçe, Kürtçe (Kurmancî) ve diğerleri</td></tr>
+          <tr><td>Odak noktaları</td><td>Pedagojik danışmanlık, gelişim, topluluk, günlük hayatta yön gösterme</td></tr>
+          <tr><td>Ücret</td><td>Ebeveynler için ücretsiz. İleride ek özellikler için isteğe bağlı bir premium abonelik gelebilir. Kurumların kayıt yaptırması ücretsiz kalır.</td></tr>
+          <tr><td>Kurucu</td><td>Fatih Bucak, yaklaşık beş yıl eğitmen (Erzieher) olarak çalıştı</td></tr>
+          <tr><td>Önemli sınırlar</td><td>Teşhis yok, hukuki danışmanlık yok, uzmanların yerini tutmaz</td></tr>
+        </table>
+        <p class="note"><a href="https://apps.apple.com/app/parentpeak/id6831707635" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.parentpeak.app" target="_blank" rel="noopener">Google Play</a> · <a href="https://www.instagram.com/parentpeak.app/" target="_blank" rel="noopener">Instagram @parentpeak.app</a> · <a href="../">parentpeak.com</a></p>
+      </div>
+    </section>
+
+    <section id="texte" class="alt">
+      <div class="wrap">
+        <h2 data-l="de">Texte</h2><h2 data-l="tr">Metinler</h2>
+        <p class="sub" data-l="de">Zum Herunterladen als Word-Datei. Der Gastbeitrag ist in der Ich-Form von Fatih Bucak geschrieben, die Pressemitteilung ist neutral und darf redaktionell bearbeitet werden.</p>
+        <p class="sub" data-l="tr">Word dosyası olarak indirilebilir. Konuk yazısı Fatih Bucak'ın ağzından yazılmıştır, basın bülteni tarafsızdır ve editör tarafından düzenlenebilir.</p>
+        <ul class="list" data-l="de"><li><span>Gastbeitrag (Ich-Form)</span> <a href="texte/01-Gastbeitrag-DE.docx" download>Word (.docx)</a></li>
+<li><span>Pressemitteilung</span> <a href="texte/02-Pressemitteilung-DE.docx" download>Word (.docx)</a></li>
+<li><span>Kurzmeldung (Bezirkszeitung, WhatsApp)</span> <a href="texte/03-Kurzmeldung-DE.docx" download>Word (.docx)</a></li>
+<li><span>Funktionen im Detail</span> <a href="texte/04-Funktionen-im-Detail-DE.docx" download>Word (.docx)</a></li>
+<li><span>Faktenblatt (zweisprachig)</span> <a href="texte/05-Faktenblatt-DE-TR.docx" download>Word (.docx)</a></li>
+<li><span>Bildunterschriften (zweisprachig)</span> <a href="texte/06-Bildunterschriften-DE-TR.docx" download>Word (.docx)</a></li>
+<li><span>Texte für WhatsApp und Instagram (zweisprachig)</span> <a href="texte/07-Social-Texte-DE-TR.docx" download>Word (.docx)</a></li></ul>
+        <ul class="list" data-l="tr"><li><span>Konuk yazısı (birinci tekil kişi)</span> <a href="texte/01-Gastbeitrag-TR.docx" download>Word (.docx)</a></li>
+<li><span>Basın bülteni</span> <a href="texte/02-Pressemitteilung-TR.docx" download>Word (.docx)</a></li>
+<li><span>Kısa haber (semt gazetesi, WhatsApp)</span> <a href="texte/03-Kurzmeldung-TR.docx" download>Word (.docx)</a></li>
+<li><span>Özellikler ayrıntılı</span> <a href="texte/04-Funktionen-im-Detail-TR.docx" download>Word (.docx)</a></li>
+<li><span>Bilgi kartı (iki dilli)</span> <a href="texte/05-Faktenblatt-DE-TR.docx" download>Word (.docx)</a></li>
+<li><span>Görsel altyazıları (iki dilli)</span> <a href="texte/06-Bildunterschriften-DE-TR.docx" download>Word (.docx)</a></li>
+<li><span>WhatsApp ve Instagram metinleri (iki dilli)</span> <a href="texte/07-Social-Texte-DE-TR.docx" download>Word (.docx)</a></li></ul>
+        <h3 data-l="de" style="margin:28px 0 8px;color:var(--navy)">Kurzmeldung zum Kopieren</h3><h3 data-l="tr" style="margin:28px 0 8px;color:var(--navy)">Kopyalanabilir kısa haber</h3>
+        <div class="copy" data-l="de"><p id="kurz-de" style="margin-top:0">ParentPeak: Familien-App auch auf Türkisch und Kurdisch. Die kostenlose Familien-App ParentPeak begleitet Eltern im Alltag: mit KI-Elternberatung (ohne Diagnosen), Spielideen, einem Wegweiser zu Familienleistungen, Familien-Küche, Kalender und einer Familien-Community, in der sich Familien in der Nähe kennenlernen. Es gibt sie für iPhone und Android auf Deutsch, Englisch, Türkisch und Kurdisch. Gegründet hat sie Fatih Bucak, früher fast fünf Jahre Erzieher. Mehr Infos: parentpeak.com · Instagram: @parentpeak.app</p><button class="btn btn-ghost" type="button" data-copy="kurz-de">Text kopieren</button></div>
+        <div class="copy" data-l="tr"><p id="kurz-tr" style="margin-top:0">ParentPeak: Aile uygulaması Türkçe ve Kürtçe de var. Ücretsiz aile uygulaması ParentPeak, ebeveynlere günlük hayatta eşlik ediyor: yapay zekâ ebeveyn danışmanı (teşhis koymaz), oyun fikirleri, aile haklarına dair rehber, aile mutfağı, takvim ve yakındaki ailelerin tanıştığı bir Aile Topluluğu ile. iPhone ve Android için Almanca, İngilizce, Türkçe ve Kürtçe mevcut. Kurucusu, yaklaşık beş yıl eğitmen (Erzieher) olarak çalışan Fatih Bucak. Daha fazla bilgi: parentpeak.com · Instagram: @parentpeak.app</p><button class="btn btn-ghost" type="button" data-copy="kurz-tr">Metni kopyala</button></div>
+      </div>
+    </section>
+
+    <section id="bilder">
+      <div class="wrap">
+        <h2 data-l="de">Bilder</h2><h2 data-l="tr">Görseller</h2>
+        <p class="sub" data-l="de">Funktionskarten (zum Download antippen), App-Screenshots, Logo und Store-Badges. Die Screenshots zeigen Beispieldaten, keine echten Familien.</p>
+        <p class="sub" data-l="tr">Özellik kartları (indirmek için dokunun), uygulama ekran görüntüleri, logo ve mağaza rozetleri. Ekran görüntülerinde örnek veriler vardır, gerçek aileler değil.</p>
+        <div class="grid" data-l="de"><figure class="shot"><a href="bilder/01-ki-beratung-de.jpg" download><img src="bilder/01-ki-beratung-de-thumb.webp" width="360" height="450" loading="lazy" alt="KI-Elternberatung"></a><figcaption>KI-Elternberatung<br><a href="bilder/01-ki-beratung-de.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/02-community-de.jpg" download><img src="bilder/02-community-de-thumb.webp" width="360" height="450" loading="lazy" alt="Familien-Community"></a><figcaption>Familien-Community<br><a href="bilder/02-community-de.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/03-familien-geld-de.jpg" download><img src="bilder/03-familien-geld-de-thumb.webp" width="360" height="450" loading="lazy" alt="Familien-Geld"></a><figcaption>Familien-Geld<br><a href="bilder/03-familien-geld-de.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/04-impulse-spielideen-de.jpg" download><img src="bilder/04-impulse-spielideen-de-thumb.webp" width="360" height="450" loading="lazy" alt="Impulse &amp; Spielideen"></a><figcaption>Impulse &amp; Spielideen<br><a href="bilder/04-impulse-spielideen-de.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/05-familien-kueche-de.jpg" download><img src="bilder/05-familien-kueche-de-thumb.webp" width="360" height="450" loading="lazy" alt="Familien-Küche"></a><figcaption>Familien-Küche<br><a href="bilder/05-familien-kueche-de.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/06-events-de.jpg" download><img src="bilder/06-events-de-thumb.webp" width="360" height="450" loading="lazy" alt="Events in der Nähe"></a><figcaption>Events in der Nähe<br><a href="bilder/06-events-de.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/07-familien-zentrale-de.jpg" download><img src="bilder/07-familien-zentrale-de-thumb.webp" width="360" height="450" loading="lazy" alt="Familien-Zentrale"></a><figcaption>Familien-Zentrale<br><a href="bilder/07-familien-zentrale-de.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/08-kalender-de.jpg" download><img src="bilder/08-kalender-de-thumb.webp" width="360" height="450" loading="lazy" alt="Familienkalender"></a><figcaption>Familienkalender<br><a href="bilder/08-kalender-de.jpg" download>JPG (1080 × 1350)</a></figcaption></figure></div>
+        <div class="grid" data-l="tr"><figure class="shot"><a href="bilder/01-ki-beratung-tr.jpg" download><img src="bilder/01-ki-beratung-tr-thumb.webp" width="360" height="450" loading="lazy" alt="Yapay zekâ ebeveyn danışmanı"></a><figcaption>Yapay zekâ ebeveyn danışmanı<br><a href="bilder/01-ki-beratung-tr.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/02-community-tr.jpg" download><img src="bilder/02-community-tr-thumb.webp" width="360" height="450" loading="lazy" alt="Aile Topluluğu"></a><figcaption>Aile Topluluğu<br><a href="bilder/02-community-tr.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/03-familien-geld-tr.jpg" download><img src="bilder/03-familien-geld-tr-thumb.webp" width="360" height="450" loading="lazy" alt="Aile Finansları"></a><figcaption>Aile Finansları<br><a href="bilder/03-familien-geld-tr.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/04-impulse-spielideen-tr.jpg" download><img src="bilder/04-impulse-spielideen-tr-thumb.webp" width="360" height="450" loading="lazy" alt="İlham ve oyun fikirleri"></a><figcaption>İlham ve oyun fikirleri<br><a href="bilder/04-impulse-spielideen-tr.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/05-familien-kueche-tr.jpg" download><img src="bilder/05-familien-kueche-tr-thumb.webp" width="360" height="450" loading="lazy" alt="Aile mutfağı"></a><figcaption>Aile mutfağı<br><a href="bilder/05-familien-kueche-tr.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/06-events-tr.jpg" download><img src="bilder/06-events-tr-thumb.webp" width="360" height="450" loading="lazy" alt="Yakındaki etkinlikler"></a><figcaption>Yakındaki etkinlikler<br><a href="bilder/06-events-tr.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/07-familien-zentrale-tr.jpg" download><img src="bilder/07-familien-zentrale-tr-thumb.webp" width="360" height="450" loading="lazy" alt="Aile merkezi"></a><figcaption>Aile merkezi<br><a href="bilder/07-familien-zentrale-tr.jpg" download>JPG (1080 × 1350)</a></figcaption></figure>
+<figure class="shot"><a href="bilder/08-kalender-tr.jpg" download><img src="bilder/08-kalender-tr-thumb.webp" width="360" height="450" loading="lazy" alt="Aile takvimi"></a><figcaption>Aile takvimi<br><a href="bilder/08-kalender-tr.jpg" download>JPG (1080 × 1350)</a></figcaption></figure></div>
+        <p class="note" data-l="de" style="margin-top:20px"><strong>App-Screenshots (Deutsch):</strong> <a href="../assets/screens/de/01_home.webp" download>Start</a> · <a href="../assets/screens/de/02_ki_beratung.webp" download>KI</a> · <a href="../assets/screens/de/03_events.webp" download>Events</a> · <a href="../assets/screens/de/04_kueche.webp" download>Küche</a> · <a href="../assets/screens/de/05_zentrale.webp" download>Zentrale</a> · <a href="../assets/screens/de/06_geld.webp" download>Geld</a> · <a href="../assets/screens/de/07_kalender.webp" download>Kalender</a> · <a href="../assets/screens/de/08_netzwerk.webp" download>Community</a></p>
+        <p class="note" data-l="tr" style="margin-top:20px"><strong>Ekran görüntüleri (Türkçe):</strong> <a href="../assets/screens/tr/01_home.webp" download>Start</a> · <a href="../assets/screens/tr/02_ki_beratung.webp" download>KI</a> · <a href="../assets/screens/tr/03_events.webp" download>Events</a> · <a href="../assets/screens/tr/04_kueche.webp" download>Küche</a> · <a href="../assets/screens/tr/05_zentrale.webp" download>Zentrale</a> · <a href="../assets/screens/tr/06_geld.webp" download>Geld</a> · <a href="../assets/screens/tr/07_kalender.webp" download>Kalender</a> · <a href="../assets/screens/tr/08_netzwerk.webp" download>Community</a></p>
+        <p class="note"><strong>Logo / Rozetler:</strong> <a href="../assets/app-icon.png" download>App-Icon (PNG)</a> · <a href="../assets/store/badge-appstore.svg" download>App Store Badge</a> · <a href="../assets/store/badge-googleplay.png" download>Google Play Badge</a></p>
+      </div>
+    </section>
+
+    <section id="videos" class="alt">
+      <div class="wrap">
+        <h2 data-l="de">Videos</h2><h2 data-l="tr">Videolar</h2>
+        <p class="sub" data-l="de">Hochformat (9:16), für Website, Instagram und WhatsApp. Diese Dateien sind für das Web verkleinert. Höher aufgelöste Versionen schicken wir auf Anfrage.</p>
+        <p class="sub" data-l="tr">Dikey format (9:16), internet sitesi, Instagram ve WhatsApp için. Bu dosyalar web için küçültülmüştür. Daha yüksek çözünürlüklü sürümleri istek üzerine gönderiyoruz.</p>
+        <div class="grid" data-l="de"><figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-Video-DE.webp" width="270" height="480"><source src="videos/ParentPeak-Video-DE.mp4" type="video/mp4"></video><figcaption>Gesamtvideo (30 Sek.)<br><a href="videos/ParentPeak-Video-DE.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-main.webp" width="270" height="480"><source src="videos/ParentPeak-main.mp4" type="video/mp4"></video><figcaption>Überblick<br><a href="videos/ParentPeak-main.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-ki.webp" width="270" height="480"><source src="videos/ParentPeak-ki.mp4" type="video/mp4"></video><figcaption>KI-Elternberatung<br><a href="videos/ParentPeak-ki.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-kueche.webp" width="270" height="480"><source src="videos/ParentPeak-kueche.mp4" type="video/mp4"></video><figcaption>Familien-Küche<br><a href="videos/ParentPeak-kueche.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-entwicklung.webp" width="270" height="480"><source src="videos/ParentPeak-entwicklung.mp4" type="video/mp4"></video><figcaption>Entwicklung & Impulse<br><a href="videos/ParentPeak-entwicklung.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-wochenende.webp" width="270" height="480"><source src="videos/ParentPeak-wochenende.mp4" type="video/mp4"></video><figcaption>Wochenende planen<br><a href="videos/ParentPeak-wochenende.mp4" download>MP4</a></figcaption></figure></div>
+        <div class="grid" data-l="tr"><figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-Video-TR.webp" width="270" height="480"><source src="videos/ParentPeak-Video-TR.mp4" type="video/mp4"></video><figcaption>Genel video (30 sn.)<br><a href="videos/ParentPeak-Video-TR.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-TR-main.webp" width="270" height="480"><source src="videos/ParentPeak-TR-main.mp4" type="video/mp4"></video><figcaption>Genel bakış<br><a href="videos/ParentPeak-TR-main.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-TR-ki.webp" width="270" height="480"><source src="videos/ParentPeak-TR-ki.mp4" type="video/mp4"></video><figcaption>Yapay zekâ danışman<br><a href="videos/ParentPeak-TR-ki.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-TR-mutfak.webp" width="270" height="480"><source src="videos/ParentPeak-TR-mutfak.mp4" type="video/mp4"></video><figcaption>Aile mutfağı<br><a href="videos/ParentPeak-TR-mutfak.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-TR-gelisim.webp" width="270" height="480"><source src="videos/ParentPeak-TR-gelisim.mp4" type="video/mp4"></video><figcaption>Gelişim ve ilham<br><a href="videos/ParentPeak-TR-gelisim.mp4" download>MP4</a></figcaption></figure>
+<figure class="shot vid"><video controls preload="none" playsinline poster="videos/ParentPeak-TR-aile.webp" width="270" height="480"><source src="videos/ParentPeak-TR-aile.mp4" type="video/mp4"></video><figcaption>Aile<br><a href="videos/ParentPeak-TR-aile.mp4" download>MP4</a></figcaption></figure></div>
+      </div>
+    </section>
+
+    <section id="qr">
+      <div class="wrap">
+        <h2 data-l="de">QR-Codes &amp; Links</h2><h2 data-l="tr">QR kodlar ve bağlantılar</h2>
+        <p class="sub" data-l="de">Der App-Link erkennt iPhone oder Android und öffnet den passenden Store. Am Computer zeigt er beide Stores. Bitte für Print und Video den jeweils passenden Code nehmen. So sehen wir, welcher Weg Leserinnen und Leser zur App geführt hat.</p>
+        <p class="sub" data-l="tr">Uygulama bağlantısı iPhone veya Android'i tanır ve doğru mağazayı açar. Bilgisayarda iki mağazayı da gösterir. Lütfen baskı ve video için uygun kodu kullanın. Böylece okurları hangi yolun uygulamaya getirdiğini görebiliriz.</p>
+        <div class="qrs">
+          <figure class="shot"><img src="qr/QR-App-Artikel-Text.png" width="180" height="180" loading="lazy" alt="QR-Code App Artikel"><figcaption><span data-l="de">Artikel / Text</span><span data-l="tr">Makale / metin</span><br><code>parentpeak.com/app?src=koepru</code><br><a href="qr/QR-App-Artikel-Text.png" download>PNG</a></figcaption></figure>
+          <figure class="shot"><img src="qr/QR-App-Video.png" width="180" height="180" loading="lazy" alt="QR-Code App Video"><figcaption><span data-l="de">Video</span><span data-l="tr">Video</span><br><code>parentpeak.com/app?src=koepru-video</code><br><a href="qr/QR-App-Video.png" download>PNG</a></figcaption></figure>
+          <figure class="shot"><img src="qr/QR-App-Bezirkszeitungen.png" width="180" height="180" loading="lazy" alt="QR-Code App Bezirkszeitungen"><figcaption><span data-l="de">Bezirkszeitungen</span><span data-l="tr">Semt gazeteleri</span><br><code>parentpeak.com/app?src=bezirk</code><br><a href="qr/QR-App-Bezirkszeitungen.png" download>PNG</a></figcaption></figure>
+          <figure class="shot"><img src="qr/QR-Website.png" width="180" height="180" loading="lazy" alt="QR-Code Website"><figcaption>Website<br><code>parentpeak.com</code><br><a href="qr/QR-Website.png" download>PNG</a></figcaption></figure>
+          <figure class="shot"><img src="qr/QR-Instagram-Profil.png" width="180" height="180" loading="lazy" alt="QR-Code Instagram"><figcaption>Instagram<br><code>@parentpeak.app</code><br><a href="qr/QR-Instagram-Profil.png" download>PNG</a></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="nutzung">
+      <div class="wrap">
+        <h2 data-l="de">Hinweise zur Verwendung</h2><h2 data-l="tr">Kullanım notları</h2>
+        <ol class="use" data-l="de">
+          <li>Alle Materialien dürfen im Zusammenhang mit Berichten über ParentPeak veröffentlicht werden.</li>
+          <li>Bitte nicht verändern, die Funktionen nicht anders darstellen und die Hinweise „keine Diagnosen“ und „keine Rechtsberatung“ beibehalten.</li>
+          <li>Wenn die Redaktion den Beitrag als Gastbeitrag oder Anzeige einordnet, bitte entsprechend kennzeichnen.</li>
+          <li>Wir lesen den Text vor der Veröffentlichung gern gegen.</li>
+        </ol>
+        <ol class="use" data-l="tr">
+          <li>Tüm materyaller ParentPeak ile ilgili haberlerde yayımlanabilir.</li>
+          <li>Lütfen değiştirmeyin, özellikleri farklı anlatmayın ve „teşhis yok“ ile „hukuki danışmanlık değildir“ notlarını koruyun.</li>
+          <li>Editör yazıyı konuk yazısı veya reklam olarak değerlendirirse, lütfen buna göre işaretleyin.</li>
+          <li>Yayından önce metni memnuniyetle birlikte okuruz.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section style="padding-top:40px;">
+      <div class="wrap">
+        <div class="contact">
+          <h2 data-l="de">Kontakt für die Redaktion</h2><h2 data-l="tr">Editör için iletişim</h2>
+          <p>Fatih Bucak, Gründer<br><a href="mailto:partner@parentpeak.de">partner@parentpeak.de</a> · <a href="tel:+491632456355">0163 245 63 55</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="../datenschutz.html">Datenschutz</a>
+    <a href="../agb.html">AGB</a>
+    <a href="../impressum.html">Impressum</a>
+  </footer>
+  <script>
+    (function () {
+      var set = function (l) { document.body.setAttribute('data-lang', l); document.documentElement.lang = l; try { localStorage.setItem('presse-lang', l); } catch (e) {} };
+      var h = (location.hash || '').replace('#', '');
+      var saved = null; try { saved = localStorage.getItem('presse-lang'); } catch (e) {}
+      var start = (h === 'tr' || h === 'de') ? h : (saved === 'tr' ? 'tr' : ((navigator.language || '').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'de'));
+      set(start);
+      document.querySelectorAll('.langs button').forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-set')); }); });
+      document.querySelectorAll('[data-copy]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var t = document.getElementById(b.getAttribute('data-copy')).textContent;
+          var done = function () { var o = b.textContent; b.textContent = '✓'; setTimeout(function () { b.textContent = o; }, 1500); };
+          if (navigator.clipboard) navigator.clipboard.writeText(t).then(done); else { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); done(); }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

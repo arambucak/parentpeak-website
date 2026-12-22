@@ -15,6 +15,9 @@ const requiredFiles = [
   'assets/store/qr_appstore.png',
   'assets/store/qr_googleplay.png',
   'app/index.html',
+  'presse/index.html',
+  'presse/texte/01-Gastbeitrag-DE.docx',
+  'presse/qr/QR-App-Artikel-Text.png',
 ];
 
 await Promise.all(requiredFiles.map((file) => access(new URL(file, import.meta.url))));
@@ -49,6 +52,13 @@ if (/Beta-Tester|TestFlight|beta tester|Join the beta/i.test(html + script)) {
 // Ehrlichkeit: solange Premium nicht startet, nichts "für immer" versprechen.
 if (/für immer kostenlos|Basis dauerhaft|free forever|Free, always|pour toujours|para siempre|per sempre|kalıcı olarak ücretsiz|her dem belaş|مجانية دائمًا/i.test(html + script)) {
   throw new Error('Found a "free forever" promise; Premium is planned, keep pricing honest.');
+}
+const pressPage = await readFile(new URL('presse/index.html', import.meta.url), 'utf8');
+if (/komplett kostenlos|DSGVO-konform|für immer kostenlos|free forever|kalıcı olarak ücretsiz|Beta-Tester|TestFlight/i.test(pressPage)) {
+  throw new Error('Press page contains an unsupported or outdated claim.');
+}
+for (const snippet of ['parentpeak.com/app?src=koepru', 'partner@parentpeak.de', 'keine Rechtsberatung']) {
+  if (!pressPage.includes(snippet)) throw new Error(`Press page misses: ${snippet}`);
 }
 const qrPage = await readFile(new URL('app/index.html', import.meta.url), 'utf8');
 for (const snippet of ['https://api.parentpeak.com/go/scan', 'https://apps.apple.com/app/parentpeak/id6831707635', 'https://play.google.com/store/apps/details?id=com.parentpeak.app', 'noindex']) {
