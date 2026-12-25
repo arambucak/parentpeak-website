@@ -79,4 +79,9 @@ const aasa = JSON.parse(await readFile(new URL('.well-known/apple-app-site-assoc
 if (!aasa.applinks?.details?.[0]?.appIDs?.includes('3735V8U6N2.com.parentpeak.app')) {
   throw new Error('apple-app-site-association must list 3735V8U6N2.com.parentpeak.app');
 }
+const assetlinks = JSON.parse(await readFile(new URL('.well-known/assetlinks.json', import.meta.url), 'utf8'));
+const androidTarget = assetlinks[0]?.target;
+if (androidTarget?.package_name !== 'com.parentpeak.app' || !/^([0-9A-F]{2}:){31}[0-9A-F]{2}$/.test(androidTarget?.sha256_cert_fingerprints?.[0] ?? '')) {
+  throw new Error('assetlinks.json must list com.parentpeak.app with a SHA-256 fingerprint');
+}
 console.log('Parentpeak website checks passed.');
