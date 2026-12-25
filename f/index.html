@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#24425E">
+  <title>Einladung zu ParentPeak</title>
+  <link rel="icon" href="../assets/app-icon.png?v=4">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #F5F7F6; color: #24425E; text-align: center; }
+    main { padding: 32px 20px; max-width: 440px; }
+    img.logo { width: 96px; height: 96px; border-radius: 22px; }
+    h1 { font-size: 1.5rem; margin: 18px 0 8px; }
+    p { margin: 0 0 18px; line-height: 1.5; }
+    .steps { text-align: start; margin: 0 auto 22px; padding: 0; list-style: none; counter-reset: s; }
+    .steps li { counter-increment: s; position: relative; padding: 8px 0 8px 40px; line-height: 1.4; }
+    [dir="rtl"] .steps li { padding: 8px 40px 8px 0; }
+    .steps li::before { content: counter(s); position: absolute; left: 0; top: 6px; width: 28px; height: 28px; border-radius: 50%; background: #24425E; color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 0.9rem; }
+    [dir="rtl"] .steps li::before { left: auto; right: 0; }
+    .badges { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 22px; }
+    .badges img { height: 50px; width: auto; max-width: 100%; }
+    .qr { display: none; gap: 24px; justify-content: center; margin-bottom: 22px; }
+    .qr img { width: 120px; height: 120px; }
+    .qr figcaption { font-size: 0.85rem; margin-top: 4px; }
+    .qr figure { margin: 0; }
+    a.open { display: inline-block; padding: 12px 22px; border-radius: 999px; border: 2px solid #24425E; color: #24425E; font-weight: 700; text-decoration: none; }
+    .free { margin-top: 22px; font-size: 0.9rem; opacity: 0.8; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="../assets/app-icon.png?v=4" alt="ParentPeak">
+    <h1 id="title">Du wurdest zu ParentPeak eingeladen</h1>
+    <p id="text">ParentPeak ist die Familien-App für Eltern. So nimmst du die Einladung an:</p>
+    <ol class="steps">
+      <li id="step1">Lade die App.</li>
+      <li id="step2">Tippe danach noch einmal auf den Einladungslink und dann auf „App öffnen“.</li>
+    </ol>
+    <div class="badges">
+      <a id="ios" href="https://apps.apple.com/app/parentpeak/id6831707635"><img src="../assets/store/badge-appstore.svg" alt="Download on the App Store"></a>
+      <a id="android" href="https://play.google.com/store/apps/details?id=com.parentpeak.app"><img src="../assets/store/badge-googleplay.png" alt="Get it on Google Play"></a>
+    </div>
+    <div class="qr" id="qr">
+      <figure><img src="../assets/store/qr_appstore.png" alt="QR-Code App Store"><figcaption>App Store</figcaption></figure>
+      <figure><img src="../assets/store/qr_googleplay.png" alt="QR-Code Google Play"><figcaption>Google Play</figcaption></figure>
+    </div>
+    <p id="haveapp" hidden><span id="haveText">Du hast die App schon?</span><br><a class="open" id="open" href="#">App öffnen</a></p>
+    <p class="free" id="free">Für Eltern kostenlos.</p>
+  </main>
+  <script>
+    // Landeseite für Einladungslinks: parentpeak.com/f/?t=<token>.
+    // Der Link führt nicht mehr in die Web-App, sondern erklärt in zwei Schritten,
+    // wie man die Einladung annimmt. "App öffnen" übergibt den Token an die
+    // installierte App (parentpeak://friend/<token>). Die Seite zählt nur Quelle
+    // und Plattform (src=einladung), ohne Cookies und ohne den Token zu senden.
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var token = params.get('t') || '';
+      var validToken = /^[A-Za-z0-9_-]{8,64}$/.test(token) ? token : '';
+      var ua = navigator.userAgent || '';
+      var platform = /android/i.test(ua) ? 'android'
+        : (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) ? 'ios'
+        : 'other';
+      var texts = {
+        de: ['Du wurdest zu ParentPeak eingeladen', 'ParentPeak ist die Familien-App für Eltern. So nimmst du die Einladung an:', 'Lade die App.', 'Tippe danach noch einmal auf den Einladungslink und dann auf „App öffnen“.', 'Du hast die App schon?', 'App öffnen', 'Für Eltern kostenlos.'],
+        en: ['You have been invited to ParentPeak', 'ParentPeak is the family app for parents. Here is how to accept the invitation:', 'Get the app.', 'Then tap the invitation link again and choose “Open app”.', 'Already have the app?', 'Open app', 'Free for parents.'],
+        tr: ['ParentPeak\'e davet edildin', 'ParentPeak, ebeveynler için aile uygulamasıdır. Daveti şöyle kabul edebilirsin:', 'Uygulamayı indir.', 'Sonra davet bağlantısına tekrar dokun ve „Uygulamayı aç“ seçeneğine bas.', 'Uygulaman zaten var mı?', 'Uygulamayı aç', 'Ebeveynler için ücretsiz.'],
+        ku: ['Tu bi ParentPeak ve hatî vexwendin', 'ParentPeak sepana malbatê ji bo dêûbavan e. Vexwendinê bi vî awayî qebûl bike:', 'Sepanê daxîne.', 'Piştre dîsa li lînka vexwendinê bitikîne û „Sepanê veke“ hilbijêre.', 'Sepan jixwe li cem te ye?', 'Sepanê veke', 'Ji bo dêûbavan belaş e.'],
+        fr: ['Vous êtes invité(e) sur ParentPeak', 'ParentPeak est l’application familiale pour les parents. Voici comment accepter l’invitation :', 'Téléchargez l’application.', 'Touchez ensuite à nouveau le lien d’invitation, puis « Ouvrir l’app ».', 'Vous avez déjà l’application ?', 'Ouvrir l’app', 'Gratuit pour les parents.'],
+        es: ['Te han invitado a ParentPeak', 'ParentPeak es la app familiar para madres y padres. Así aceptas la invitación:', 'Descarga la app.', 'Después vuelve a tocar el enlace de invitación y elige «Abrir app».', '¿Ya tienes la app?', 'Abrir app', 'Gratis para madres y padres.'],
+        it: ['Sei stato invitato su ParentPeak', 'ParentPeak è l’app per le famiglie e i genitori. Ecco come accettare l’invito:', 'Scarica l’app.', 'Poi tocca di nuovo il link dell’invito e scegli «Apri app».', 'Hai già l’app?', 'Apri app', 'Gratis per i genitori.'],
+        ar: ['تمت دعوتك إلى ParentPeak', 'ParentPeak هو تطبيق العائلة للآباء والأمهات. هكذا تقبل الدعوة:', 'حمّل التطبيق.', 'ثم اضغط على رابط الدعوة مرة أخرى واختر «فتح التطبيق».', 'هل لديك التطبيق بالفعل؟', 'فتح التطبيق', 'مجاني للآباء والأمهات.']
+      };
+      var lang = (navigator.language || 'de').slice(0, 2);
+      var t = texts[lang] || texts.de;
+      if (texts[lang]) {
+        document.documentElement.lang = lang;
+        if (lang === 'ar') document.documentElement.dir = 'rtl';
+      }
+      document.title = t[0];
+      document.getElementById('title').textContent = t[0];
+      document.getElementById('text').textContent = t[1];
+      document.getElementById('step1').textContent = t[2];
+      document.getElementById('step2').textContent = t[3];
+      document.getElementById('haveText').textContent = t[4];
+      document.getElementById('open').textContent = t[5];
+      document.getElementById('free').textContent = t[6];
+      // Nur den passenden Store zeigen (am Computer beide und QR-Codes).
+      if (platform === 'ios') document.getElementById('android').hidden = true;
+      if (platform === 'android') document.getElementById('ios').hidden = true;
+      if (platform === 'other') document.getElementById('qr').style.display = 'flex';
+      if (validToken && platform !== 'other') {
+        document.getElementById('haveapp').hidden = false;
+        document.getElementById('open').href = 'parentpeak://friend/' + encodeURIComponent(validToken);
+      } else if (!validToken) {
+        document.getElementById('step2').hidden = true;
+      }
+      try {
+        navigator.sendBeacon('https://api.parentpeak.com/go/scan?src=einladung&p=' + platform);
+      } catch (e) { /* Zählung ist optional */ }
+    })();
+  </script>
+</body>
+</html>
