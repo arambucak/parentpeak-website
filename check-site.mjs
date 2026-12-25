@@ -75,4 +75,8 @@ for (const snippet of ['noindex', 'parentpeak://friend/', 'src=einladung', 'http
 if (/für immer kostenlos|free forever|komplett kostenlos|DSGVO-konform|geprüft|sicher/i.test(invitePage)) {
   throw new Error('Invite page contains an unsupported claim.');
 }
+const aasa = JSON.parse(await readFile(new URL('.well-known/apple-app-site-association', import.meta.url), 'utf8'));
+if (!aasa.applinks?.details?.[0]?.appIDs?.includes('3735V8U6N2.com.parentpeak.app')) {
+  throw new Error('apple-app-site-association must list 3735V8U6N2.com.parentpeak.app');
+}
 console.log('Parentpeak website checks passed.');

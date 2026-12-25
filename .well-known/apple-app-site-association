@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3735V8U6N2.com.parentpeak.app"],
+        "components": [
+          {
+            "/": "/f/",
+            "?": { "t": "*" },
+            "comment": "Einladungslinks parentpeak.com/f/?t=<token>"
+          },
+          {
+            "/": "/f/*",
+            "comment": "Frühere Form parentpeak.com/f/<token>"
+          }
+        ]
+      }
+    ]
+  }
+}
