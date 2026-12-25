@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.parentpeak.app",
+      "sha256_cert_fingerprints": [
+        "45:26:9E:0F:55:21:45:58:5F:CF:08:25:BB:4F:3D:24:3A:F2:AD:C3:47:87:3A:07:B3:7E:9A:2B:1A:4E:1B:44"
+      ]
+    }
+  }
+]
