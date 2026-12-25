@@ -69,7 +69,7 @@ for (const snippet of ['https://api.parentpeak.com/go/scan', 'https://apps.apple
   if (!qrPage.includes(snippet)) throw new Error(`QR page misses: ${snippet}`);
 }
 const invitePage = await readFile(new URL('f/index.html', import.meta.url), 'utf8');
-for (const snippet of ['noindex', 'parentpeak://app/f/', 'src=einladung', 'https://apps.apple.com/app/parentpeak/id6831707635', 'https://play.google.com/store/apps/details?id=com.parentpeak.app']) {
+for (const snippet of ['noindex', 'parentpeak://friend/', 'src=einladung', 'https://apps.apple.com/app/parentpeak/id6831707635', 'https://play.google.com/store/apps/details?id=com.parentpeak.app']) {
   if (!invitePage.includes(snippet)) throw new Error(`Invite page misses: ${snippet}`);
 }
 if (/für immer kostenlos|free forever|komplett kostenlos|DSGVO-konform|geprüft|sicher/i.test(invitePage)) {

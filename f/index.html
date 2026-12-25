@@ -54,7 +54,7 @@
     // Landeseite für Einladungslinks: parentpeak.com/f/?t=<token>.
     // Der Link führt nicht mehr in die Web-App, sondern erklärt in zwei Schritten,
     // wie man die Einladung annimmt. "App öffnen" übergibt den Token an die
-    // installierte App (parentpeak://app/f/<token>). Die Seite zählt nur Quelle
+    // installierte App (parentpeak://friend/<token>). Die Seite zählt nur Quelle
     // und Plattform (src=einladung), ohne Cookies und ohne den Token zu senden.
     (function () {
       var params = new URLSearchParams(location.search);
@@ -94,7 +94,7 @@
       if (platform === 'other') document.getElementById('qr').style.display = 'flex';
       if (validToken && platform !== 'other') {
         document.getElementById('haveapp').hidden = false;
-        document.getElementById('open').href = 'parentpeak://app/f/' + encodeURIComponent(validToken);
+        document.getElementById('open').href = 'parentpeak://friend/' + encodeURIComponent(validToken);
       } else if (!validToken) {
         document.getElementById('step2').hidden = true;
       }
